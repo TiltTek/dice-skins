@@ -1,8 +1,18 @@
 # Changelog
 
+[Français](CHANGELOG.fr.md)
+
 All notable changes to `tilttek/dice-skins` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
+
+## 0.1.2-alpha - 2026-12-22
+
+### Changed
+
+- Requires `tilttek/collections` 0.4, the minor version released with it and its security fix, and no earlier one.
+- The development requirements take `tilttek/dice-bundle` 0.3, the minor version published on 2026-12-18, and no earlier
+  one.
 
 ## 0.1.1-alpha - 2026-11-20
 
