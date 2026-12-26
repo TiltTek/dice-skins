@@ -6,6 +6,14 @@ All notable changes to `tilttek/dice-skins` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.1.3-alpha - 2026-12-26
+
+### Security
+
+- Refuses `tilttek/dice-bundle` before 0.4 when installed: 0.4.0-alpha is its latest security release, and earlier
+  versions are no longer accepted.
+- Requires `tilttek/collections` 0.4.1-alpha, its latest security release; earlier versions are no longer accepted.
+
 ## 0.1.2-alpha - 2026-12-22
 
 ### Changed
