@@ -6,6 +6,13 @@ All notable changes to `tilttek/dice-skins` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.1.4-alpha - 2026-12-29
+
+### Security
+
+- Refuses `tilttek/dice-bundle` before 0.5.0-alpha when it is installed, where MySQL and MariaDB took two members whose
+  identifiers differ by case or accents for one; earlier versions are no longer accepted.
+
 ## 0.1.3-alpha - 2026-12-26
 
 ### Security
