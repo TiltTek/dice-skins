@@ -6,6 +6,16 @@ All notable changes to `tilttek/dice-skins` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.1.5-alpha - 2027-01-01
+
+### Changed
+
+- Accepts `tilttek/collections` 0.5, the minor version its main branch opens, as well as 0.4.1.
+
+### Fixed
+
+- A contrast is written rounded down: a look refused at 4.4996 was said to stand out at 4.50 for a minimum of 4.5.
+
 ## 0.1.4-alpha - 2026-12-29
 
 ### Security

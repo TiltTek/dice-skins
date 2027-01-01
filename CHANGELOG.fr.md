@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=da46a72c12ebb87356205403e6da866278a7ae6ab0af81ad0da3a309e3df2476 -->
+<!-- phil-dev source-sha256=84645c0caf6b69b74b76c64b9effdf3ea1b0dd9bcdd30d980a726aa527388c72 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,16 @@
 Tous les changements notables de `tilttek/dice-skins` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.5-alpha - 2027-01-01
+
+### Modifié
+
+- Accepte `tilttek/collections` 0.5, la version mineure qu'ouvre sa branche principale, ainsi que 0.4.1.
+
+### Corrigé
+
+- Un contraste est écrit arrondi vers le bas : une apparence refusée à 4,4996 était dite à 4,50 pour un minimum de 4,5.
 
 ## 0.1.4-alpha - 2026-12-29
 
